@@ -1,0 +1,8 @@
+streamlit
+pydantic
+langchain-core
+langchain-groq
+pdf2image
+easyocr
+numpy
+pillow
