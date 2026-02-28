@@ -1,4 +1,5 @@
-streamlit
+flask
+flask-cors
 pydantic
 langchain-core
 langchain-groq
